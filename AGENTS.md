@@ -10,7 +10,7 @@ Este documento mapeia todo o contexto de desenvolvimento, decisões arquiteturai
 
 Para assumir o projeto, leia **nesta ordem**:
 
-### 1. **REQUISITOS.md** — O que o projeto faz
+### 1. **docs/REQUISITOS.md** — O que o projeto faz
 Comece aqui. Define:
 - Requisitos funcionais (CRUD de contatos)
 - Regras de negócio (validações, unicidade, etc)
@@ -20,7 +20,7 @@ Comece aqui. Define:
 
 ---
 
-### 2. **CLASSES.md** — Como está estruturado
+### 2. **docs/CLASSES.md** — Como está estruturado
 Leia para entender:
 - Arquitetura MVC e responsabilidades
 - Cada classe: o que faz, métodos, fluxo
@@ -31,7 +31,7 @@ Leia para entender:
 
 ---
 
-### 3. **VISUAL.md** — A Interface
+### 3. **docs/VISUAL.md** — A Interface
 Consulte para:
 - Fluxos de UI (menu, cadastro, edição, etc)
 - Comportamentos esperados (clear, cores, confirmações)
@@ -79,13 +79,14 @@ Siga o padrão em `CONTRIBUTING.md`:
 ```
 ContactManager/
 ├── AGENTS.md              ← VOCÊ ESTÁ AQUI (início)
-├── REQUISITOS.md          ← O que fazer
-├── CLASSES.md             ← Como está feito
-├── VISUAL.md              ← Como se vê
+├── README.md              ← Overview rápido
 │
-├── README.md              ← Overview geral
-├── CONTRIBUTING.md        ← Padrão de contribuição
-├── WORKSPACE.md           ← Setup local
+├── docs/                  ← Documentação detalhada
+│   ├── REQUISITOS.md      ← O que fazer
+│   ├── CLASSES.md         ← Como está feito
+│   ├── VISUAL.md          ← Como se vê
+│   ├── CONTRIBUTING.md    ← Padrão de contribuição
+│   └── WORKSPACE.md       ← Setup local
 │
 └── src/ + tests/ + ...    ← Código
 ```
@@ -197,12 +198,12 @@ Leia `CONTRIBUTING.md` e `WORKSPACE.md` para entender padrões.
 
 | Documento | Para Saber |
 |-----------|-----------|
-| **REQUISITOS.md** | O que sistema faz |
-| **CLASSES.md** | Como está estruturado |
-| **VISUAL.md** | Como funciona visualmente |
+| **docs/REQUISITOS.md** | O que sistema faz |
+| **docs/CLASSES.md** | Como está estruturado |
+| **docs/VISUAL.md** | Como funciona visualmente |
 | **README.md** | Overview técnico |
-| **CONTRIBUTING.md** | Como contribuir |
-| **WORKSPACE.md** | Setup local e troubleshooting |
+| **docs/CONTRIBUTING.md** | Como contribuir |
+| **docs/WORKSPACE.md** | Setup local e troubleshooting |
 | **AGENTS.md** | ESTE ARQUIVO (roteiro) |
 
 ---
