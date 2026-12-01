@@ -150,4 +150,18 @@ Veja [`docs/WORKSPACE.md`](docs/WORKSPACE.md) para troubleshooting.
 
 ---
 
+## 🤖 Desenvolvido com Kiro
+
+Este projeto foi desenvolvido utilizando **[Kiro Crew](https://kiro.ai)** — um agente IA autônomo para desenvolvimento de software que oferece:
+
+✨ Arquitetura assistida  
+✨ Implementação guiada  
+✨ Testes automatizados  
+✨ Documentação integrada  
+✨ Git workflow contínuo  
+
+[Aprenda mais sobre Kiro](https://kiro.ai)
+
+---
+
 Pronto para usar! 🎯
